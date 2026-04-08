@@ -1,0 +1,67 @@
+*{
+    background-color: rgb(212, 212, 167);
+    color: rgb(6, 6, 6);
+    font-family: Arial, sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+}
+
+h2{
+    color: rgb(33, 58, 132);
+    font-size: 40px;
+}
+
+#con-inputs{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#celsiusInput{
+    width: 300px;
+    padding: 20px;
+    font-size: 20px;
+    border: 2px solid rgb(33, 58, 132);
+    border-radius: 5px;
+    text-align: center;
+}
+
+#convertButton{
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: rgb(33, 58, 132);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#convertButton:hover{
+    background-color: rgb(25, 45, 100);
+}
+
+#con-resultados{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#span{
+    color: red;
+}
+
+#resultFa, #resultKel{
+    font-size: 20px;
+    color: rgb(33, 58, 132);
+}
